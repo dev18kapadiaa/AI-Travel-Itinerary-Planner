@@ -49,8 +49,16 @@ The design separates:
 ### Generated Results
 
 ![Generated Itinerary](Images/Itinerary-Details.PNG)
-![Cost Breakdown Dashboard](Images/Cost_Breakdown_Estimated.PNG)
+
+### Cost Breakdown
+
 ![Cost Bifurcation](Images/All_Cost_Included_Itinerary.PNG)
+![Cost Breakdown Dashboard](Images/Cost_Breakdown_Estimated.PNG)
+
+### Travel Estimation Conversion in Desired Currencies:
+
+![Converted Currency](Images/Cost_Breakdown_INR.PNG)
+
 
 
 ### Email Output Preview
