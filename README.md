@@ -25,7 +25,7 @@ A Streamlit-based AI application for generating personalized single-city and mul
 
 This project combines deterministic travel-data processing with LLM-based narrative planning.
 
-![Application Overview](Images/AI_Travel_UI.png)
+![Application Overview](Images/AI_Travel_UI.PNG)
 
 It provides:
 - A guided Streamlit UI for trip configuration.
@@ -44,18 +44,18 @@ The design separates:
 
 ### Landing and Input Experience
 
-![Trip Input Form](Images/Journey_Customisation_Options.png)
+![Trip Input Form](Images/Jounery_Customisation_Options.PNG)
 
 ### Generated Results
 
-![Generated Itinerary](Images/Itinerary-Details.png)
-![Cost Breakdown Dashboard](Images/Cost_Breakdown_Estimated.png)
+![Generated Itinerary](Images/Itinerary-Details.PNG)
+![Cost Breakdown Dashboard](Images/Cost_Breakdown_Estimated.PNG)
 ![Cost Bifurcation](Images/All_Cost_Included_Itinerary.PNG)
 
 
 ### Email Output Preview
 
-![HTML Email Preview](Images/Automated_Mailing_System.png)
+![HTML Email Preview](Images/Automated_Mailing_System.PNG)
 
 ## Core Features
 
